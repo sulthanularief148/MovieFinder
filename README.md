@@ -1,5 +1,7 @@
 # MovieFinder
 
+**Live:** [movie-finder-vert.vercel.app](https://movie-finder-vert.vercel.app)
+
 **Search any film instantly with debounced TMDB search, and see what other users search for most in a live "Trending" row powered by Appwrite.**
 
 MovieFinder is a React 19 + Vite app styled with Tailwind CSS v4. It loads popular movies from The Movie Database (TMDB) on start, searches as you type, and records each successful search term in an Appwrite database so the five most-searched movies appear as a trending list.
